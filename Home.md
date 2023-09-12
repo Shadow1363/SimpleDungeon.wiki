@@ -1,4 +1,4 @@
-##  Welcome to the SimpleDungeon wiki!
+##  Welcome to the SimpleDungeon wiki! v1.1.0
 **Here are the current possible values for each possible treausre:**
 * Golden Ring: 200/100
 * Silver Chalice: 70/60/110/80
