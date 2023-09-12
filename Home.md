@@ -10,5 +10,6 @@
 * Dusty Book: 81/20/120/150
 * Mysterious Orb: 54/99/119/300
 
-**Combo items:**
+## Combo items:
 Sword and Shield will double the final sum.
+Mysterious Orb and Dusty Book will get you their highest sum.
