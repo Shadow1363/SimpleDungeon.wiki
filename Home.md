@@ -13,8 +13,8 @@
 ## Combo items:
 Sword and Shield will double the final sum.
 
+**Planned Combos:**
 
-## Planned Combos:
-Mysterious Orb and Dusty Book will get you their highest sum.
+Book and Orb will get you their highest sum.
 
 Three Pearl Earnings will result in a sale price of 100 total (Don't get greedy!)
