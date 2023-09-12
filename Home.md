@@ -9,3 +9,6 @@
 * Shattered Shield: 23/25/37/200
 * Dusty Book: 81/20/120/150
 * Mysterious Orb: 54/99/119/300
+
+**Combo items:**
+Sword and Shield will double the final sum.
