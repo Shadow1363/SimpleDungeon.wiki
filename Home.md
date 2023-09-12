@@ -6,7 +6,7 @@
 * Crystal Crown: 350/500/50/50
 * Pearl Earings: 650/100/100/100
 * Sack of Gold: 150
-* Shattered Shield: 23/25/37/200
+* Shattered Shield: 23/25/37/55
 * Dusty Book: 81/20/120/150
 * Mysterious Orb: 54/99/119/300
 
