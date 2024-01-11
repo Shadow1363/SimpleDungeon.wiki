@@ -11,5 +11,5 @@
 * Mysterious Orb: 54/99/119/300
 
 ## Combo items:
-Sword and Shield will double the final sum.
-Book and Orb will get you their highest sum.
+* Sword and Shield will double the final sum.
+* Book and Orb will get you their highest sum.
